@@ -8,4 +8,5 @@ L'étude repose sur trois cartes : les distances observées aux commerces alimen
 
 Le rapport comprend également la méthodologie, l'analyse des résultats, les incertitudes et le schéma de la chaîne de prétraitement.
 
-Consulter et télécharger mon rapport final (PDF) : other/rapport_jacot_gael.pdf 
+[Consulter et télécharger mon rapport final (PDF)](other/rapport_jacot_gael.pdf)
+
